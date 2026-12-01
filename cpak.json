@@ -4,7 +4,7 @@
   "name": "MAME",
   "description": "Emulate arcade machines and historical computer systems.",
   "version": "0.285",
-  "image": "ghcr.io/containerpak/mame@sha256:90c4579021af28175eb4d5129073620290b9af7635259523fb9d8c770bdc78b7",
+  "image": "ghcr.io/containerpak/mame@sha256:a0d35a193fde83bf5cd708065045a5a71ba7ff83e93458ec67f10ec1d6903ba8",
   "binaries": [
     "/usr/games/mame"
   ],
